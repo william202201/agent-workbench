@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-workbench"
+version = "0.1.0"
+description = "工具调用、执行记录与人工审批，在同一个工作台。"
+requires-python = ">=3.11"
+dependencies = []
+license = {text = "MIT"}
+
+[tool.setuptools.package-data]
+agent_workbench = ["static/*"]
+
+[tool.setuptools.packages.find]
+include = ["agent_workbench*"]
